@@ -24,9 +24,11 @@ The interface's functions, return values, events, and errors are checked against
 - The constructor mints the entire supply to the nonzero receiver, which must differ from the token's own address.
 - Supply is specified in **base units**, without automatic scaling in the contract. `ethers.parseUnits("1000000", 18)` represents one million tokens.
 - The initial supply may be any value from zero through `2^256 - 1` base units.
-- No owner, roles, minting after deployment, burning, pausing, blocklisting, upgrade mechanism, or privileged relayer exists.
+- No owner, roles, minting after deployment, exposed burn function, pausing, blocklisting, upgrade mechanism, or privileged relayer exists.
 - Standard `transfer`, `approve`, and `transferFrom` remain available. Transfers have no tax or automatic receiver callbacks.
 - All token movements to the token contract's own address revert with `ERC20InvalidReceiver`, including zero-value transfers, signed payments, and callback-triggered transfers. Transfers between holders and transfers back to the same holder remain supported.
+
+Project-reported transfers to the burn address are recorded in the [burn report](burns/README.md) and [machine-readable burn ledger](burns/bsc-mainnet.json). These transfers do not reduce the contract's `totalSupply()`.
 
 ## Implemented extensions
 

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "network": "bsc",
+  "chainId": 56,
+  "token": {
+    "address": "0xa11A111A3100DDe3224995982643CA592111AA11",
+    "name": "Longtail",
+    "symbol": "TAIL",
+    "decimals": 18,
+    "initialSupplyBaseUnits": "100000000000000000000000000"
+  },
+  "burnMethod": "transferToBurnAddress",
+  "burnAddress": "0x000000000000000000000000000000000000dEaD",
+  "reducesTotalSupply": false,
+  "summary": {
+    "recordCount": 1,
+    "totalAmountBaseUnits": "800000000000000000000000",
+    "totalAmountTokens": "800000",
+    "percentageOfInitialSupply": "0.8"
+  },
+  "burns": [
+    {
+      "transactionHash": "0xf819ab27a2a103e50230d26081118d1ccb7fcfcbecab2ea02ac49ef63d7c21ac",
+      "transactionUrl": "https://bscscan.com/tx/0xf819ab27a2a103e50230d26081118d1ccb7fcfcbecab2ea02ac49ef63d7c21ac",
+      "receiptStatus": 1,
+      "blockNumber": 136984500,
+      "blockHash": "0xde03d9f1b975f10bc4431fabffd92a383363acfca60802e654d2e6ce8ce58573",
+      "logIndex": 299,
+      "timestamp": "2026-12-02T10:46:37Z",
+      "from": "0x631a52566152799DB3cffb5432F9d1d60Dc91c8d",
+      "to": "0x000000000000000000000000000000000000dEaD",
+      "amountBaseUnits": "800000000000000000000000",
+      "amountTokens": "800000"
+    }
+  ]
+}
