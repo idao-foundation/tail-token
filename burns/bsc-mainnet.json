@@ -13,10 +13,10 @@
   "burnAddress": "0x000000000000000000000000000000000000dEaD",
   "reducesTotalSupply": false,
   "summary": {
-    "recordCount": 2,
-    "totalAmountBaseUnits": "1000000000000000000000000",
-    "totalAmountTokens": "1000000",
-    "percentageOfInitialSupply": "1"
+    "recordCount": 3,
+    "totalAmountBaseUnits": "1250000000000000000000000",
+    "totalAmountTokens": "1250000",
+    "percentageOfInitialSupply": "1.25"
   },
   "burns": [
     {
@@ -44,6 +44,19 @@
       "to": "0x000000000000000000000000000000000000dEaD",
       "amountBaseUnits": "200000000000000000000000",
       "amountTokens": "200000"
+    },
+    {
+      "transactionHash": "0x8550e5af4ad96e9088a025aa905ba0c581ca15b24d416f9dda7a0d2cf5746df4",
+      "transactionUrl": "https://bscscan.com/tx/0x8550e5af4ad96e9088a025aa905ba0c581ca15b24d416f9dda7a0d2cf5746df4",
+      "receiptStatus": 1,
+      "blockNumber": 138978003,
+      "blockHash": "0xc0c6d73bb8266c572f2f3577ec2d1160a60c42fccf40015cc636d9590f7f8db2",
+      "logIndex": 357,
+      "timestamp": "2026-12-12T20:27:48Z",
+      "from": "0x631a52566152799DB3cffb5432F9d1d60Dc91c8d",
+      "to": "0x000000000000000000000000000000000000dEaD",
+      "amountBaseUnits": "250000000000000000000000",
+      "amountTokens": "250000"
     }
   ]
 }
